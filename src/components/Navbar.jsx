@@ -80,7 +80,7 @@ const Navbar = () => {
               {isDark ? <Sun size={20} /> : <Moon size={20} />}
             </button>
           </div>
-
+          {/* Theam Change */}
           <div className="md:hidden flex items-center space-x-4">
             <button
               onClick={toggleTheme}
